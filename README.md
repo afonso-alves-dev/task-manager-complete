@@ -19,7 +19,7 @@ Sistema fullstack de gerenciamento de tarefas estilo Kanban, com autenticação,
 
 ## 📸 Preview
 
-> (adicione prints aqui depois)
+
 
 * Login Page
 * Dashboard Kanban
